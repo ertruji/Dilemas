@@ -1,0 +1,511 @@
+[
+  {
+    "id": 1,
+    "text": "Quien madruga, Dios le ayuda.",
+    "explanation": "Empezar el día temprano suele darnos más tiempo, más claridad mental y mejor organización, lo que aumenta las posibilidades de que las cosas salgan bien."
+  },
+  {
+    "id": 2,
+    "text": "A quien buen árbol se arrima, buena sombra le cobija.",
+    "explanation": "Relacionarnos con personas positivas y responsables nos ayuda a crecer y a sentirnos más protegidos."
+  },
+  {
+    "id": 3,
+    "text": "No dejes para mañana lo que puedas hacer hoy.",
+    "explanation": "Hacer las cosas a tiempo reduce estrés y evita que los problemas se acumulen."
+  },
+  {
+    "id": 4,
+    "text": "Más vale prevenir que curar.",
+    "explanation": "Anticiparnos a los problemas ahorra tiempo, sufrimiento y complicaciones mayores."
+  },
+  {
+    "id": 5,
+    "text": "En boca cerrada no entran moscas.",
+    "explanation": "Pensar antes de hablar evita conflictos innecesarios y malentendidos."
+  },
+  {
+    "id": 6,
+    "text": "A palabras necias, oídos sordos.",
+    "explanation": "No merece la pena gastar energía en comentarios hirientes o sin fundamento."
+  },
+  {
+    "id": 7,
+    "text": "El que mucho abarca, poco aprieta.",
+    "explanation": "Intentar hacerlo todo a la vez suele llevar a hacerlo todo peor."
+  },
+  {
+    "id": 8,
+    "text": "Más vale tarde que nunca.",
+    "explanation": "Aunque algo no se haga en el momento ideal, hacerlo sigue siendo mejor que no hacerlo."
+  },
+  {
+    "id": 9,
+    "text": "No hay mal que por bien no venga.",
+    "explanation": "Incluso de las situaciones difíciles pueden surgir aprendizajes o nuevas oportunidades."
+  },
+  {
+    "id": 10,
+    "text": "Quien calla, otorga.",
+    "explanation": "El silencio puede interpretarse como acuerdo; por eso es importante expresar lo que pensamos."
+  },
+
+  {
+    "id": 11,
+    "text": "Cada uno recoge lo que siembra.",
+    "explanation": "Nuestras acciones suelen tener consecuencias acordes a cómo actuamos."
+  },
+  {
+    "id": 12,
+    "text": "Más vale solo que mal acompañado.",
+    "explanation": "Estar con personas que nos dañan puede ser peor que estar solos."
+  },
+  {
+    "id": 13,
+    "text": "A caballo regalado no le mires el diente.",
+    "explanation": "Cuando alguien nos da algo de buena fe, conviene agradecerlo sin exigir más."
+  },
+  {
+    "id": 14,
+    "text": "El hábito no hace al monje.",
+    "explanation": "No debemos juzgar a las personas solo por las apariencias."
+  },
+  {
+    "id": 15,
+    "text": "Al mal tiempo, buena cara.",
+    "explanation": "Mantener una actitud positiva ayuda a afrontar mejor las dificultades."
+  },
+  {
+    "id": 16,
+    "text": "Quien no arriesga, no gana.",
+    "explanation": "A veces es necesario salir de la zona de confort para avanzar."
+  },
+  {
+    "id": 17,
+    "text": "No todo lo que brilla es oro.",
+    "explanation": "No todo lo atractivo o prometedor resulta ser realmente bueno."
+  },
+  {
+    "id": 18,
+    "text": "Dime con quién andas y te diré quién eres.",
+    "explanation": "Las compañías influyen mucho en nuestra forma de ser y de actuar."
+  },
+  {
+    "id": 19,
+    "text": "A buen entendedor, pocas palabras bastan.",
+    "explanation": "Cuando hay comprensión y confianza, no hacen falta grandes explicaciones."
+  },
+  {
+    "id": 20,
+    "text": "El que espera, desespera.",
+    "explanation": "La incertidumbre prolongada genera ansiedad y malestar."
+  },
+
+  {
+    "id": 21,
+    "text": "Quien mucho habla, mucho yerra.",
+    "explanation": "Hablar en exceso aumenta la probabilidad de cometer errores o herir."
+  },
+  {
+    "id": 22,
+    "text": "Obras son amores y no buenas razones.",
+    "explanation": "Los hechos valen más que las palabras."
+  },
+  {
+    "id": 23,
+    "text": "No hay peor ciego que el que no quiere ver.",
+    "explanation": "Negarse a aceptar la realidad impide el cambio."
+  },
+  {
+    "id": 24,
+    "text": "Quien avisa no es traidor.",
+    "explanation": "Decir las cosas a tiempo evita conflictos mayores."
+  },
+  {
+    "id": 25,
+    "text": "Cada cosa a su tiempo.",
+    "explanation": "Forzar situaciones suele generar más problemas que beneficios."
+  },
+  {
+    "id": 26,
+    "text": "El que la sigue, la consigue.",
+    "explanation": "La constancia es clave para alcanzar objetivos."
+  },
+  {
+    "id": 27,
+    "text": "Lo barato sale caro.",
+    "explanation": "Elegir solo por precio puede traer problemas a largo plazo."
+  },
+  {
+    "id": 28,
+    "text": "A falta de pan, buenas son tortas.",
+    "explanation": "Adaptarse a lo que hay es mejor que quedarse bloqueado."
+  },
+  {
+    "id": 29,
+    "text": "El que mucho promete, poco cumple.",
+    "explanation": "Conviene desconfiar de promesas excesivas sin hechos."
+  },
+  {
+    "id": 30,
+    "text": "No se ganó Zamora en una hora.",
+    "explanation": "Las cosas importantes requieren tiempo y paciencia."
+  },
+
+  {
+    "id": 31,
+    "text": "Agua pasada no mueve molino.",
+    "explanation": "El pasado no se puede cambiar; lo importante es el presente."
+  },
+  {
+    "id": 32,
+    "text": "El que ríe último, ríe mejor.",
+    "explanation": "No conviene adelantarse a celebrar antes de tiempo."
+  },
+  {
+    "id": 33,
+    "text": "Quien mucho corre, pronto para.",
+    "explanation": "Ir demasiado rápido puede llevar al agotamiento."
+  },
+  {
+    "id": 34,
+    "text": "Más vale maña que fuerza.",
+    "explanation": "La inteligencia y la habilidad suelen ser más eficaces que la fuerza."
+  },
+  {
+    "id": 35,
+    "text": "A grandes males, grandes remedios.",
+    "explanation": "Los problemas graves requieren decisiones firmes."
+  },
+  {
+    "id": 36,
+    "text": "Quien mucho duerme, poco aprende.",
+    "explanation": "La excesiva pasividad limita el crecimiento personal."
+  },
+  {
+    "id": 37,
+    "text": "No es oro todo lo que reluce.",
+    "explanation": "Conviene mirar más allá de la primera impresión."
+  },
+  {
+    "id": 38,
+    "text": "El que algo quiere, algo le cuesta.",
+    "explanation": "Todo logro implica esfuerzo."
+  },
+  {
+    "id": 39,
+    "text": "Más vale prevenir que lamentar.",
+    "explanation": "Anticiparse evita arrepentimientos posteriores."
+  },
+  {
+    "id": 40,
+    "text": "El tiempo pone a cada uno en su sitio.",
+    "explanation": "Con el tiempo, la verdad y las actitudes se acaban viendo."
+  },
+
+  {
+    "id": 41,
+    "text": "A quien no quiere caldo, se le dan dos tazas.",
+    "explanation": "A veces evitamos algo y termina ocurriendo con más fuerza."
+  },
+  {
+    "id": 42,
+    "text": "El que se pica, ajos come.",
+    "explanation": "Quien reacciona con enfado suele sentirse aludido."
+  },
+  {
+    "id": 43,
+    "text": "Quien guarda, halla.",
+    "explanation": "Ser previsor y ahorrar suele dar tranquilidad."
+  },
+  {
+    "id": 44,
+    "text": "Cada loco con su tema.",
+    "explanation": "Cada persona tiene sus propias prioridades y obsesiones."
+  },
+  {
+    "id": 45,
+    "text": "No hay peor sordo que el que no quiere oír.",
+    "explanation": "Negarse a escuchar impide el entendimiento."
+  },
+  {
+    "id": 46,
+    "text": "El saber no ocupa lugar.",
+    "explanation": "Aprender siempre suma, nunca resta."
+  },
+  {
+    "id": 47,
+    "text": "A buenas horas, mangas verdes.",
+    "explanation": "Llegar tarde a una solución la hace poco útil."
+  },
+  {
+    "id": 48,
+    "text": "El que no llora, no mama.",
+    "explanation": "Expresar necesidades aumenta la posibilidad de que sean atendidas."
+  },
+  {
+    "id": 49,
+    "text": "Quien siembra vientos, recoge tempestades.",
+    "explanation": "Actuar mal suele traer consecuencias mayores."
+  },
+  {
+    "id": 50,
+    "text": "Donde hay confianza, da asco.",
+    "explanation": "La excesiva confianza sin respeto puede deteriorar las relaciones."
+  },
+
+  {
+    "id": 51,
+    "text": "Con paciencia y con saliva, el elefante se la metió a la hormiga.",
+    "explanation": "La constancia y la perseverancia, más que la fuerza o la prisa, suelen ser claves para lograr objetivos difíciles."
+  },
+  {
+    "id": 52,
+    "text": "Despacio se llega lejos.",
+    "explanation": "Avanzar a un ritmo sostenible evita el agotamiento y favorece el progreso real."
+  },
+  {
+    "id": 53,
+    "text": "El que no se consuela es porque no quiere.",
+    "explanation": "Aceptar la realidad y buscar consuelo interno ayuda a superar situaciones dolorosas."
+  },
+  {
+    "id": 54,
+    "text": "No hay peor lucha que la que no se hace.",
+    "explanation": "Intentarlo, aunque exista riesgo de fallar, es mejor que quedarse paralizado por miedo."
+  },
+  {
+    "id": 55,
+    "text": "A fuerza de golpes se aprende a caminar.",
+    "explanation": "Los errores y tropiezos forman parte del aprendizaje y del crecimiento personal."
+  },
+  {
+    "id": 56,
+    "text": "El que se levanta tarde, todo el día corre.",
+    "explanation": "La organización y la anticipación reducen el estrés diario."
+  },
+  {
+    "id": 57,
+    "text": "No hay camino fácil si el destino merece la pena.",
+    "explanation": "Las metas valiosas suelen requerir esfuerzo y compromiso."
+  },
+  {
+    "id": 58,
+    "text": "El que persevera, alcanza.",
+    "explanation": "La constancia es más importante que el talento puntual."
+  },
+  {
+    "id": 59,
+    "text": "Cada cual sabe dónde le aprieta el zapato.",
+    "explanation": "Solo uno mismo conoce de verdad sus límites y necesidades emocionales."
+  },
+  {
+    "id": 60,
+    "text": "Nadie escarmienta en cabeza ajena.",
+    "explanation": "Cada persona necesita vivir sus propias experiencias para aprender."
+  },
+
+  {
+    "id": 61,
+    "text": "Quien no se mueve, no nota las cadenas.",
+    "explanation": "Salir de la zona de confort permite tomar conciencia de lo que nos limita."
+  },
+  {
+    "id": 62,
+    "text": "A lo hecho, pecho.",
+    "explanation": "Asumir responsabilidades sin castigarnos en exceso favorece la madurez emocional."
+  },
+  {
+    "id": 63,
+    "text": "El miedo guarda la viña.",
+    "explanation": "El miedo tiene una función protectora, pero no debe paralizarnos."
+  },
+  {
+    "id": 64,
+    "text": "Quien tropieza y no cae, adelanta camino.",
+    "explanation": "Aprender del error sin rendirse fortalece la resiliencia."
+  },
+  {
+    "id": 65,
+    "text": "No hay peor enemigo que uno mismo.",
+    "explanation": "El diálogo interno negativo puede ser el mayor obstáculo personal."
+  },
+  {
+    "id": 66,
+    "text": "Cada oveja con su pareja.",
+    "explanation": "Rodearse de personas afines favorece el bienestar emocional."
+  },
+  {
+    "id": 67,
+    "text": "A la fuerza ni los zapatos entran.",
+    "explanation": "Forzarse o forzar a otros suele generar rechazo y sufrimiento."
+  },
+  {
+    "id": 68,
+    "text": "El que no sabe a dónde va, cualquier camino le sirve.",
+    "explanation": "Tener objetivos claros da sentido y dirección a la vida."
+  },
+  {
+    "id": 69,
+    "text": "No por mucho madrugar amanece más temprano.",
+    "explanation": "Hay procesos que necesitan su tiempo; la impaciencia no los acelera."
+  },
+  {
+    "id": 70,
+    "text": "Quien no arriesga, no cruza el río.",
+    "explanation": "El cambio personal implica asumir cierta incertidumbre."
+  },
+
+  {
+    "id": 71,
+    "text": "Más vale un mal acuerdo que un buen pleito.",
+    "explanation": "Buscar soluciones dialogadas reduce desgaste emocional."
+  },
+  {
+    "id": 72,
+    "text": "El que mucho piensa, poco hace.",
+    "explanation": "La reflexión excesiva puede convertirse en bloqueo."
+  },
+  {
+    "id": 73,
+    "text": "A cada cual le llega su San Martín.",
+    "explanation": "Las consecuencias de nuestras acciones suelen aparecer con el tiempo."
+  },
+  {
+    "id": 74,
+    "text": "Nadie es profeta en su tierra.",
+    "explanation": "A veces buscamos fuera el reconocimiento que no llega cerca."
+  },
+  {
+    "id": 75,
+    "text": "No hay peor desprecio que no hacer aprecio.",
+    "explanation": "Ignorar provocaciones protege la estabilidad emocional."
+  },
+  {
+    "id": 76,
+    "text": "El que no se conforma, no disfruta.",
+    "explanation": "Aceptar lo que no se puede cambiar favorece la paz interior."
+  },
+  {
+    "id": 77,
+    "text": "Quien se excusa, se acusa.",
+    "explanation": "Asumir errores sin justificarse fortalece la autoestima."
+  },
+  {
+    "id": 78,
+    "text": "Cada palo que aguante su vela.",
+    "explanation": "Responsabilizarnos de nuestras decisiones es parte del crecimiento."
+  },
+  {
+    "id": 79,
+    "text": "A veces menos es más.",
+    "explanation": "Simplificar la vida reduce estrés y aumenta bienestar."
+  },
+  {
+    "id": 80,
+    "text": "Quien no se valora, se regala.",
+    "explanation": "La autoestima es clave para relaciones sanas."
+  },
+
+  {
+    "id": 81,
+    "text": "El que mucho aguanta, poco se respeta.",
+    "explanation": "Poner límites es una forma de autocuidado."
+  },
+  {
+    "id": 82,
+    "text": "A buen paso, buen descanso.",
+    "explanation": "Gestionar bien el esfuerzo permite disfrutar del descanso."
+  },
+  {
+    "id": 83,
+    "text": "Nadie aprende en cabeza ajena.",
+    "explanation": "La experiencia personal es clave en el aprendizaje emocional."
+  },
+  {
+    "id": 84,
+    "text": "El que se conoce, se gobierna.",
+    "explanation": "El autoconocimiento facilita la autorregulación emocional."
+  },
+  {
+    "id": 85,
+    "text": "No hay mayor riqueza que la salud.",
+    "explanation": "Cuidar cuerpo y mente es una inversión prioritaria."
+  },
+  {
+    "id": 86,
+    "text": "El que mucho promete, se compromete.",
+    "explanation": "Prometer menos y cumplir más reduce presión emocional."
+  },
+  {
+    "id": 87,
+    "text": "A nadie le amarga un dulce.",
+    "explanation": "Permitirse pequeños placeres mejora el equilibrio emocional."
+  },
+  {
+    "id": 88,
+    "text": "Quien se compara, se pierde.",
+    "explanation": "Compararse constantemente erosiona la autoestima."
+  },
+  {
+    "id": 89,
+    "text": "Cada cual carga con su mochila.",
+    "explanation": "Todas las personas arrastran dificultades invisibles."
+  },
+  {
+    "id": 90,
+    "text": "No hay mayor libertad que la tranquilidad de conciencia.",
+    "explanation": "Vivir acorde a tus valores aporta paz interior."
+  },
+
+  {
+    "id": 91,
+    "text": "Quien no se escucha, se pierde.",
+    "explanation": "Atender a las propias emociones guía decisiones más sanas."
+  },
+  {
+    "id": 92,
+    "text": "A veces callar también es decir.",
+    "explanation": "El silencio consciente puede ser una forma de autocontrol."
+  },
+  {
+    "id": 93,
+    "text": "No todo depende de ti.",
+    "explanation": "Aceptar lo que no controlamos reduce ansiedad."
+  },
+  {
+    "id": 94,
+    "text": "Quien se cuida, se quiere.",
+    "explanation": "El autocuidado es una expresión de amor propio."
+  },
+  {
+    "id": 95,
+    "text": "El que se adapta, sobrevive.",
+    "explanation": "La flexibilidad emocional es clave en los cambios."
+  },
+  {
+    "id": 96,
+    "text": "A veces perder es ganar.",
+    "explanation": "Soltar puede abrir nuevas oportunidades."
+  },
+  {
+    "id": 97,
+    "text": "El que se exige demasiado, se rompe.",
+    "explanation": "La autoexigencia extrema conduce al agotamiento."
+  },
+  {
+    "id": 98,
+    "text": "Quien se respeta, se hace respetar.",
+    "explanation": "El respeto propio marca cómo nos tratan los demás."
+  },
+  {
+    "id": 99,
+    "text": "No hay mejor juez que uno mismo.",
+    "explanation": "Conectar con valores propios guía decisiones coherentes."
+  },
+  {
+    "id": 100,
+    "text": "Paso a paso también es avanzar.",
+    "explanation": "El progreso lento sigue siendo progreso."
+  }
+]

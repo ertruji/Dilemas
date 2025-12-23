@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "text": "Afilar el hacha",
+    "explanation": "Significa parar de vez en cuando para descansar, reflexionar y planificar, de modo que después podamos seguir con más claridad, energía y eficacia."
+  },
+  {
+    "id": 2,
+    "text": "Tomarse las cosas con calma",
+    "explanation": "Implica no reaccionar impulsivamente y dar espacio a la reflexión antes de actuar."
+  },
+  {
+    "id": 3,
+    "text": "Parar para coger impulso",
+    "explanation": "A veces detenerse no es retroceder, sino prepararse mejor para avanzar."
+  },
+  {
+    "id": 4,
+    "text": "Respirar hondo",
+    "explanation": "Tomar conciencia de la respiración ayuda a calmar la mente y regular las emociones."
+  },
+  {
+    "id": 5,
+    "text": "Dar un paso atrás",
+    "explanation": "Alejarse un poco de una situación permite verla con más perspectiva y menos carga emocional."
+  },
+  {
+    "id": 6,
+    "text": "Poner los pies en la tierra",
+    "explanation": "Aceptar la realidad tal como es ayuda a tomar decisiones más realistas y sanas."
+  },
+  {
+    "id": 7,
+    "text": "Cargar pilas",
+    "explanation": "Dedicarse tiempo para descansar y recuperar energía física y mental."
+  },
+  {
+    "id": 8,
+    "text": "Bajar el ritmo",
+    "explanation": "Reducir la velocidad de vida ayuda a disminuir estrés y mejorar bienestar."
+  },
+  {
+    "id": 9,
+    "text": "Tomarse un respiro",
+    "explanation": "Hacer una pausa breve puede evitar reacciones impulsivas o decisiones precipitadas."
+  },
+  {
+    "id": 10,
+    "text": "Verlo con otros ojos",
+    "explanation": "Cambiar de perspectiva permite encontrar soluciones nuevas a viejos problemas."
+  },
+  {
+    "id": 11,
+    "text": "Dormirlo y decidir mañana",
+    "explanation": "Dejar pasar tiempo antes de decidir reduce errores provocados por emociones intensas."
+  },
+  {
+    "id": 12,
+    "text": "No cargar con mochilas ajenas",
+    "explanation": "Cada persona es responsable de sus propios problemas y emociones."
+  },
+  {
+    "id": 13,
+    "text": "Escuchar al cuerpo",
+    "explanation": "El cansancio, el dolor o la tensión son señales de que necesitamos cuidarnos."
+  },
+  {
+    "id": 14,
+    "text": "Hacer borrón y cuenta nueva",
+    "explanation": "Dejar atrás errores o conflictos permite empezar de nuevo sin rencor."
+  },
+  {
+    "id": 15,
+    "text": "No llegar a todo",
+    "explanation": "Aceptar los propios límites es una forma sana de autocuidado."
+  },
+  {
+    "id": 16,
+    "text": "Soltar lastre",
+    "explanation": "Liberarse de cargas emocionales innecesarias facilita avanzar más ligero."
+  },
+  {
+    "id": 17,
+    "text": "Poner límites",
+    "explanation": "Decir hasta dónde llegamos protege nuestra energía y nuestra autoestima."
+  },
+  {
+    "id": 18,
+    "text": "Decir basta",
+    "explanation": "Reconocer cuándo algo ya no es sano evita el desgaste emocional."
+  },
+  {
+    "id": 19,
+    "text": "Tomarse las cosas menos a pecho",
+    "explanation": "No personalizarlo todo reduce sufrimiento y conflictos."
+  },
+  {
+    "id": 20,
+    "text": "Mirar hacia dentro",
+    "explanation": "Reflexionar sobre lo que sentimos y pensamos favorece el autoconocimiento."
+  },
+  {
+    "id": 21,
+    "text": "No machacarse",
+    "explanation": "Evitar el diálogo interno duro mejora la salud emocional."
+  },
+  {
+    "id": 22,
+    "text": "Cuidarse un poco más",
+    "explanation": "Dedicarse tiempo no es egoísmo, es necesidad."
+  },
+  {
+    "id": 23,
+    "text": "No vivir en piloto automático",
+    "explanation": "Ser consciente de lo que hacemos y sentimos mejora la calidad de vida."
+  },
+  {
+    "id": 24,
+    "text": "Tomar perspectiva",
+    "explanation": "Alejarse mentalmente de un problema ayuda a relativizarlo."
+  },
+  {
+    "id": 25,
+    "text": "Escoger las batallas",
+    "explanation": "No todos los conflictos merecen nuestra energía."
+  },
+  {
+    "id": 26,
+    "text": "No cargar con todo",
+    "explanation": "Repartir responsabilidades evita el agotamiento emocional."
+  },
+  {
+    "id": 27,
+    "text": "Escuchar sin juzgar",
+    "explanation": "La escucha empática fortalece relaciones y comprensión."
+  },
+  {
+    "id": 28,
+    "text": "Poner en orden las ideas",
+    "explanation": "Reflexionar ayuda a tomar decisiones más claras y coherentes."
+  },
+  {
+    "id": 29,
+    "text": "Reconectar con uno mismo",
+    "explanation": "Volver a escucharse ayuda a saber qué necesitamos realmente."
+  },
+  {
+    "id": 30,
+    "text": "No ir siempre corriendo",
+    "explanation": "Reducir la prisa diaria mejora el bienestar mental."
+  },
+  {
+    "id": 31,
+    "text": "Permitirse fallar",
+    "explanation": "Aceptar el error como parte del aprendizaje reduce miedo y autoexigencia."
+  },
+  {
+    "id": 32,
+    "text": "Cerrar etapas",
+    "explanation": "Aceptar que algo terminó permite avanzar sin cargas."
+  },
+  {
+    "id": 33,
+    "text": "Escuchar el silencio",
+    "explanation": "El silencio consciente ayuda a ordenar pensamientos y emociones."
+  },
+  {
+    "id": 34,
+    "text": "Tomarse la vida con más filosofía",
+    "explanation": "Aceptar que no todo depende de nosotros reduce estrés."
+  },
+  {
+    "id": 35,
+    "text": "No exigirse tanto",
+    "explanation": "Reducir la autoexigencia protege la salud mental."
+  },
+  {
+    "id": 36,
+    "text": "Buscar equilibrio",
+    "explanation": "Compaginar obligaciones y descanso favorece una vida más sana."
+  },
+  {
+    "id": 37,
+    "text": "Parar a tiempo",
+    "explanation": "Detectar señales de agotamiento evita problemas mayores."
+  },
+  {
+    "id": 38,
+    "text": "Vivir el presente",
+    "explanation": "Centrarse en el ahora reduce ansiedad y rumiación."
+  },
+  {
+    "id": 39,
+    "text": "No perderse a uno mismo",
+    "explanation": "Mantener la coherencia personal es clave para el bienestar."
+  },
+  {
+    "id": 40,
+    "text": "Cuidar la mente",
+    "explanation": "La salud mental requiere atención diaria, igual que el cuerpo."
+  },
+  {
+    "id": 41,
+    "text": "Bajar expectativas",
+    "explanation": "Expectativas más realistas reducen frustración."
+  },
+  {
+    "id": 42,
+    "text": "Aprender a decir no",
+    "explanation": "Negarse cuando es necesario protege la energía emocional."
+  },
+  {
+    "id": 43,
+    "text": "Darse permiso",
+    "explanation": "Permitirse descansar, disfrutar o equivocarse es autocuidado."
+  },
+  {
+    "id": 44,
+    "text": "No vivir de espaldas a lo que siento",
+    "explanation": "Reconocer emociones evita que se acumulen."
+  },
+  {
+    "id": 45,
+    "text": "Escuchar el propio ritmo",
+    "explanation": "Respetar los tiempos personales evita comparaciones dañinas."
+  },
+  {
+    "id": 46,
+    "text": "Soltar el control",
+    "explanation": "Aceptar que no todo depende de uno mismo reduce ansiedad."
+  },
+  {
+    "id": 47,
+    "text": "Cuidar el diálogo interno",
+    "explanation": "Hablarse con respeto mejora la autoestima."
+  },
+  {
+    "id": 48,
+    "text": "No llegar exhausto a todo",
+    "explanation": "Priorizar evita vivir permanentemente agotado."
+  },
+  {
+    "id": 49,
+    "text": "Hacer espacio",
+    "explanation": "Dejar huecos en la agenda permite respirar mentalmente."
+  },
+  {
+    "id": 50,
+    "text": "Elegirse a uno mismo",
+    "explanation": "Priorizar el propio bienestar no es egoísmo, es salud emocional."
+  },
+  {
+    "id": 51,
+    "text": "Tomar distancia",
+    "explanation": "Alejarse un poco de una situación o relación ayuda a pensar con más claridad y menos carga emocional."
+  },
+  {
+    "id": 52,
+    "text": "Poner límites sanos",
+    "explanation": "Marcar hasta dónde llegas protege tu energía y evita el desgaste emocional."
+  },
+  {
+    "id": 53,
+    "text": "Escuchar sin reaccionar",
+    "explanation": "Escuchar antes de responder reduce conflictos y mejora la comprensión."
+  },
+  {
+    "id": 54,
+    "text": "No entrar al trapo",
+    "explanation": "Evitar provocaciones innecesarias protege la calma y el autocontrol."
+  },
+  {
+    "id": 55,
+    "text": "Bajar un punto",
+    "explanation": "Reducir la intensidad emocional ayuda a pensar y comunicar mejor."
+  },
+  {
+    "id": 56,
+    "text": "Tomar aire",
+    "explanation": "Hacer una pausa consciente permite regular emociones antes de actuar."
+  },
+  {
+    "id": 57,
+    "text": "No ir a la contra",
+    "explanation": "Elegir cuándo discutir evita choques innecesarios."
+  },
+  {
+    "id": 58,
+    "text": "Escoger el momento",
+    "explanation": "Hablar en el momento adecuado mejora el resultado de la comunicación."
+  },
+  {
+    "id": 59,
+    "text": "No tirar de la cuerda",
+    "explanation": "Forzar situaciones suele romper relaciones o generar resistencia."
+  },
+  {
+    "id": 60,
+    "text": "Dar margen",
+    "explanation": "Conceder tiempo y espacio favorece soluciones más serenas."
+  },
+  {
+    "id": 61,
+    "text": "Rebajar expectativas",
+    "explanation": "Expectativas realistas reducen frustración y decepción."
+  },
+  {
+    "id": 62,
+    "text": "No cargar con culpas que no son mías",
+    "explanation": "Diferenciar responsabilidades evita la culpa innecesaria."
+  },
+  {
+    "id": 63,
+    "text": "Cuidar las formas",
+    "explanation": "El cómo se dice algo es tan importante como lo que se dice."
+  },
+  {
+    "id": 64,
+    "text": "No ir con el piloto automático",
+    "explanation": "Vivir con atención plena mejora decisiones y bienestar."
+  },
+  {
+    "id": 65,
+    "text": "Hacer limpieza mental",
+    "explanation": "Ordenar pensamientos reduce ansiedad y confusión."
+  },
+  {
+    "id": 66,
+    "text": "Soltar expectativas ajenas",
+    "explanation": "Vivir según valores propios libera presión externa."
+  },
+  {
+    "id": 67,
+    "text": "No tomárselo como algo personal",
+    "explanation": "Despersonalizar reduce el impacto emocional de críticas."
+  },
+  {
+    "id": 68,
+    "text": "Poner palabras a lo que siento",
+    "explanation": "Nombrar emociones ayuda a gestionarlas mejor."
+  },
+  {
+    "id": 69,
+    "text": "No forzar conversaciones",
+    "explanation": "Respetar tiempos emocionales facilita el diálogo auténtico."
+  },
+  {
+    "id": 70,
+    "text": "Cerrar el día",
+    "explanation": "Desconectar mentalmente al final del día favorece el descanso."
+  },
+  {
+    "id": 71,
+    "text": "Elegir mis prioridades",
+    "explanation": "Decidir qué es importante evita dispersión y agotamiento."
+  },
+  {
+    "id": 72,
+    "text": "No vivir con prisa",
+    "explanation": "Reducir la urgencia constante mejora la salud mental."
+  },
+  {
+    "id": 73,
+    "text": "Escuchar con empatía",
+    "explanation": "Comprender al otro fortalece vínculos y reduce conflictos."
+  },
+  {
+    "id": 74,
+    "text": "Tomar nota de las señales",
+    "explanation": "Atender al cuerpo y a las emociones previene el desgaste."
+  },
+  {
+    "id": 75,
+    "text": "No exigirse tanto",
+    "explanation": "Bajar la autoexigencia protege la autoestima."
+  },
+  {
+    "id": 76,
+    "text": "Reordenar prioridades",
+    "explanation": "Ajustar prioridades ayuda a recuperar equilibrio."
+  },
+  {
+    "id": 77,
+    "text": "No estirar más de la cuenta",
+    "explanation": "Reconocer límites evita llegar al agotamiento."
+  },
+  {
+    "id": 78,
+    "text": "Darse un margen de error",
+    "explanation": "Aceptar errores como parte del proceso reduce miedo."
+  },
+  {
+    "id": 79,
+    "text": "Cuidar el descanso",
+    "explanation": "Dormir y desconectar son básicos para la salud emocional."
+  },
+  {
+    "id": 80,
+    "text": "No compararse constantemente",
+    "explanation": "Compararse erosiona la autoestima y el bienestar."
+  },
+  {
+    "id": 81,
+    "text": "Revisar cómo me hablo",
+    "explanation": "Un diálogo interno amable mejora la confianza personal."
+  },
+  {
+    "id": 82,
+    "text": "No asumirlo todo",
+    "explanation": "Compartir responsabilidades reduce carga emocional."
+  },
+  {
+    "id": 83,
+    "text": "Tomar conciencia",
+    "explanation": "Darse cuenta de patrones personales permite cambiarlos."
+  },
+  {
+    "id": 84,
+    "text": "Poner orden",
+    "explanation": "Ordenar espacios y tareas reduce estrés mental."
+  },
+  {
+    "id": 85,
+    "text": "No vivir a base de exigencias",
+    "explanation": "La vida necesita equilibrio entre deber y disfrute."
+  },
+  {
+    "id": 86,
+    "text": "Dar espacio al silencio",
+    "explanation": "El silencio consciente ayuda a clarificar ideas."
+  },
+  {
+    "id": 87,
+    "text": "Escuchar antes de juzgar",
+    "explanation": "La escucha abierta favorece relaciones sanas."
+  },
+  {
+    "id": 88,
+    "text": "No tensar la situación",
+    "explanation": "Relajar el ambiente facilita acuerdos."
+  },
+  {
+    "id": 89,
+    "text": "Cuidar la energía",
+    "explanation": "Elegir dónde poner la energía protege el bienestar."
+  },
+  {
+    "id": 90,
+    "text": "No llegar al límite",
+    "explanation": "Parar antes del agotamiento previene problemas mayores."
+  },
+  {
+    "id": 91,
+    "text": "Elegir con calma",
+    "explanation": "Decidir sin prisa reduce errores impulsivos."
+  },
+  {
+    "id": 92,
+    "text": "Hacer espacio mental",
+    "explanation": "Reducir saturación mental mejora claridad."
+  },
+  {
+    "id": 93,
+    "text": "No vivir en tensión",
+    "explanation": "Relajarse conscientemente mejora la salud emocional."
+  },
+  {
+    "id": 94,
+    "text": "Escuchar el cansancio",
+    "explanation": "El cansancio es una señal legítima de pausa."
+  },
+  {
+    "id": 95,
+    "text": "No ir siempre al límite",
+    "explanation": "Vivir al límite continuo genera desgaste."
+  },
+  {
+    "id": 96,
+    "text": "Cuidar el equilibrio",
+    "explanation": "Equilibrar trabajo, descanso y ocio mejora la calidad de vida."
+  },
+  {
+    "id": 97,
+    "text": "Darse tiempo",
+    "explanation": "Respetar los propios ritmos favorece procesos sanos."
+  },
+  {
+    "id": 98,
+    "text": "No sobrecargarse",
+    "explanation": "Aceptar menos compromisos protege la salud mental."
+  },
+  {
+    "id": 99,
+    "text": "Elegir dónde estar",
+    "explanation": "Seleccionar entornos y personas cuida el bienestar."
+  },
+  {
+    "id": 100,
+    "text": "Priorizar el bienestar",
+    "explanation": "El bienestar emocional es la base para una vida equilibrada."
+  }
+]

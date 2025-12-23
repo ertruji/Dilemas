@@ -1,0 +1,511 @@
+[
+  {
+    "id": 1,
+    "text": "Mi pareja revisa mi móvil sin preguntarme.",
+    "explanation": "Cariño, para mí la confianza es muy importante. Cuando miras mi móvil sin decírmelo me siento incómodo y como si no confiaras en mí. Preferiría que, si tienes alguna duda, me lo preguntes directamente."
+  },
+  {
+    "id": 2,
+    "text": "Mi pareja deja siempre las cosas fuera de su sitio y me saca de quicio.",
+    "explanation": "Sé que no lo haces a propósito, pero cuando las cosas quedan fuera de su sitio me pongo muy nervioso. ¿Podemos intentar recogerlas juntos para que los dos estemos más tranquilos?"
+  },
+  {
+    "id": 3,
+    "text": "Mi pareja llega tarde sin avisar.",
+    "explanation": "Cuando llegas tarde y no me avisas me quedo preocupado y molesto. Me ayudaría mucho que me mandaras un mensaje para quedarme más tranquilo."
+  },
+  {
+    "id": 4,
+    "text": "Mi pareja minimiza algo que para mí es importante.",
+    "explanation": "Para ti puede no ser gran cosa, pero para mí sí lo es. Me gustaría que respetaras cómo me siento, aunque no lo veas igual."
+  },
+  {
+    "id": 5,
+    "text": "Un compañero de trabajo me interrumpe constantemente.",
+    "explanation": "Déjame terminar un momento, por favor. Después te escucho encantado."
+  },
+  {
+    "id": 6,
+    "text": "Me cargan tareas que no me corresponden en el trabajo.",
+    "explanation": "Ahora mismo ya tengo mi trabajo asignado completo. Si quieres que haga esto, tendríamos que ver qué otra tarea dejo."
+  },
+  {
+    "id": 7,
+    "text": "Un jefe solo señala errores.",
+    "explanation": "Agradecería que, además de los errores, también me indicaras qué cosas estoy haciendo bien para poder mejorar mejor."
+  },
+  {
+    "id": 8,
+    "text": "Me critico mucho a mí mismo cuando fallo.",
+    "explanation": "He cometido un error, pero eso no significa que sea un desastre. Puedo aprender y hacerlo mejor la próxima vez."
+  },
+  {
+    "id": 9,
+    "text": "Me comparo con otras personas.",
+    "explanation": "Cada persona tiene su ritmo. Yo estoy haciendo lo que puedo con lo que tengo ahora."
+  },
+  {
+    "id": 10,
+    "text": "Un desconocido me habla de malas formas.",
+    "explanation": "Prefiero que me hables con respeto. Si no, no voy a seguir esta conversación."
+  },
+
+  {
+    "id": 11,
+    "text": "Un amigo solo me llama cuando necesita algo.",
+    "explanation": "A veces tengo la sensación de que solo hablamos cuando necesitas algo. Me gustaría que nuestra relación fuera más equilibrada."
+  },
+  {
+    "id": 12,
+    "text": "Un amigo cancela planes a última hora.",
+    "explanation": "Entiendo que a veces surgen cosas, pero cuando cancelas tan tarde me siento poco tenido en cuenta."
+  },
+  {
+    "id": 13,
+    "text": "Un amigo hace bromas que me hieren.",
+    "explanation": "Sé que lo dices en broma, pero a mí me duele. Te agradecería que no hicieras ese tipo de comentarios conmigo."
+  },
+  {
+    "id": 14,
+    "text": "Mi hijo no me obedece y pierdo la paciencia.",
+    "explanation": "Ahora estoy muy enfadado y no quiero hablar así. Vamos a calmarnos y luego lo hablamos."
+  },
+  {
+    "id": 15,
+    "text": "Me siento culpable por perder la paciencia con mi hijo.",
+    "explanation": "Antes me he equivocado gritándote. Lo siento. Vamos a intentar hacerlo mejor los dos."
+  },
+  {
+    "id": 16,
+    "text": "Mis padres opinan sobre mis decisiones.",
+    "explanation": "Entiendo que os preocupe, pero esta decisión es mía y necesito que la respetéis."
+  },
+  {
+    "id": 17,
+    "text": "Siento que nunca cumplo las expectativas de mis padres.",
+    "explanation": "Hago lo mejor que puedo y necesito aceptar que no siempre voy a cumplir lo que otros esperan de mí."
+  },
+  {
+    "id": 18,
+    "text": "Discuto con un hermano por temas antiguos.",
+    "explanation": "Esto pasó hace tiempo y seguir sacándolo solo nos hace daño. Prefiero que miremos hacia adelante."
+  },
+  {
+    "id": 19,
+    "text": "Un hermano no reconoce errores.",
+    "explanation": "No necesito que me des la razón, solo que reconozcas cómo me hizo sentir."
+  },
+  {
+    "id": 20,
+    "text": "Un desconocido invade mi espacio personal.",
+    "explanation": "¿Te importa guardar un poco de distancia? Me siento más cómodo así."
+  },
+
+  {
+    "id": 21,
+    "text": "Me cuesta decir que no.",
+    "explanation": "Ahora mismo no puedo hacerlo, prefiero ser sincero antes que comprometerme y fallar."
+  },
+  {
+    "id": 22,
+    "text": "Me exijo demasiado.",
+    "explanation": "No tengo que hacerlo todo perfecto para que esté bien."
+  },
+  {
+    "id": 23,
+    "text": "Me siento culpable por descansar.",
+    "explanation": "Descansar no es perder el tiempo, es cuidarme."
+  },
+  {
+    "id": 24,
+    "text": "Me hablo mal cuando algo sale mal.",
+    "explanation": "Esto no ha salido bien, pero no define quién soy."
+  },
+  {
+    "id": 25,
+    "text": "Mi pareja quiere hablar y yo necesito espacio.",
+    "explanation": "Ahora mismo necesito un rato para tranquilizarme. Luego hablamos con calma."
+  },
+  {
+    "id": 26,
+    "text": "Siento celos sin pruebas.",
+    "explanation": "Esto que siento es mío y tengo que trabajarlo yo, no descargarlo en el otro."
+  },
+  {
+    "id": 27,
+    "text": "Me cuesta pedir ayuda.",
+    "explanation": "Ahora mismo no puedo con todo y necesito ayuda."
+  },
+  {
+    "id": 28,
+    "text": "Un compañero se aprovecha de mi buena disposición.",
+    "explanation": "Puedo ayudarte esta vez, pero no puedo asumirlo siempre."
+  },
+  {
+    "id": 29,
+    "text": "Me siento agotado emocionalmente.",
+    "explanation": "Necesito parar un poco y cuidarme."
+  },
+  {
+    "id": 30,
+    "text": "No desconecto del trabajo.",
+    "explanation": "Ahora no voy a pensar en esto, mañana lo retomo."
+  },
+
+  {
+    "id": 31,
+    "text": "Mi hijo no quiere contarme lo que le pasa.",
+    "explanation": "Cuando quieras hablar, aquí estoy."
+  },
+  {
+    "id": 32,
+    "text": "Mis padres me hacen sentir en deuda.",
+    "explanation": "Os agradezco mucho lo que habéis hecho, pero necesito vivir a mi manera."
+  },
+  {
+    "id": 33,
+    "text": "Me cuesta perdonarme errores del pasado.",
+    "explanation": "Hice lo que supe con lo que tenía en ese momento."
+  },
+  {
+    "id": 34,
+    "text": "Un amigo no respeta mis tiempos.",
+    "explanation": "Ahora no puedo quedar, cuando pueda te aviso."
+  },
+  {
+    "id": 35,
+    "text": "Me siento invisible en reuniones.",
+    "explanation": "Me gustaría aportar mi punto de vista."
+  },
+  {
+    "id": 36,
+    "text": "Me enfado por detalles pequeños.",
+    "explanation": "Esto no va solo de esto, necesito ver qué me está pasando."
+  },
+  {
+    "id": 37,
+    "text": "Me cuesta expresar enfado.",
+    "explanation": "Esto que ha pasado me ha molestado y necesito decirlo."
+  },
+  {
+    "id": 38,
+    "text": "Me siento responsable de la felicidad ajena.",
+    "explanation": "Puedo acompañar, pero no cargar con todo."
+  },
+  {
+    "id": 39,
+    "text": "Me cuesta soltar el control.",
+    "explanation": "No todo depende de mí."
+  },
+  {
+    "id": 40,
+    "text": "No disfruto mis logros.",
+    "explanation": "Esto que he conseguido también cuenta."
+  },
+
+  {
+    "id": 41,
+    "text": "Mi pareja me dice que exagero.",
+    "explanation": "Para mí no es exagerado, así es como lo siento."
+  },
+  {
+    "id": 42,
+    "text": "Evito conflictos familiares.",
+    "explanation": "Prefiero hablarlo ahora que guardármelo."
+  },
+  {
+    "id": 43,
+    "text": "Me cuesta decir lo que necesito.",
+    "explanation": "Ahora mismo necesito esto de ti."
+  },
+  {
+    "id": 44,
+    "text": "Un hijo me desafía en público.",
+    "explanation": "Luego hablamos de esto en privado."
+  },
+  {
+    "id": 45,
+    "text": "Me siento poco valorado.",
+    "explanation": "Me ayudaría sentir que se reconoce mi esfuerzo."
+  },
+  {
+    "id": 46,
+    "text": "Un desconocido me provoca.",
+    "explanation": "No voy a entrar en esto."
+  },
+  {
+    "id": 47,
+    "text": "Me cuesta cerrar etapas.",
+    "explanation": "Esta etapa fue importante, pero ya terminó."
+  },
+  {
+    "id": 48,
+    "text": "Me juzgo por sentir emociones negativas.",
+    "explanation": "Sentirme así no me hace débil."
+  },
+  {
+    "id": 49,
+    "text": "Me siento desbordado.",
+    "explanation": "Ahora mismo necesito bajar el ritmo."
+  },
+  {
+    "id": 50,
+    "text": "No me permito parar.",
+    "explanation": "Parar también es avanzar."
+  },
+
+  {
+    "id": 51,
+    "text": "Mi pareja siempre quiere tener la última palabra.",
+    "explanation": "No necesito ganar la discusión, pero sí sentir que mi punto de vista también cuenta."
+  },
+  {
+    "id": 52,
+    "text": "Mi pareja se pone a la defensiva cuando le digo algo.",
+    "explanation": "No te lo digo para atacarte, te lo digo para que nos entendamos mejor."
+  },
+  {
+    "id": 53,
+    "text": "Siento que mi pareja no me escucha de verdad.",
+    "explanation": "Me ayudaría que me escucharas sin interrumpirme, solo para entender cómo me siento."
+  },
+  {
+    "id": 54,
+    "text": "Un compañero de trabajo me habla con ironía.",
+    "explanation": "Prefiero que me hables de forma directa y respetuosa."
+  },
+  {
+    "id": 55,
+    "text": "En el trabajo me piden cosas fuera de horario.",
+    "explanation": "Ahora mismo estoy fuera de horario laboral, mañana lo vemos con calma."
+  },
+  {
+    "id": 56,
+    "text": "Siento que mi jefe no confía en mí.",
+    "explanation": "Me gustaría saber si hay algo que pueda mejorar para que confíes más en mi trabajo."
+  },
+  {
+    "id": 57,
+    "text": "Me digo que debería estar mejor de lo que estoy.",
+    "explanation": "Estoy como estoy, y eso también es válido ahora."
+  },
+  {
+    "id": 58,
+    "text": "Me machaco por no llegar a todo.",
+    "explanation": "No soy una máquina, hago lo que puedo."
+  },
+  {
+    "id": 59,
+    "text": "Me comparo con personas más jóvenes.",
+    "explanation": "Mi valor no depende de la edad ni de comparaciones."
+  },
+  {
+    "id": 60,
+    "text": "Un desconocido me ignora cuando hablo.",
+    "explanation": "Si no hay interés, prefiero no seguir la conversación."
+  },
+
+  {
+    "id": 61,
+    "text": "Un amigo no cumple lo que promete.",
+    "explanation": "Cuando dices que harás algo y no lo cumples, me siento decepcionado."
+  },
+  {
+    "id": 62,
+    "text": "Un amigo me habla solo de sí mismo.",
+    "explanation": "Me gustaría que también hubiera espacio para lo que me pasa a mí."
+  },
+  {
+    "id": 63,
+    "text": "Mi hijo me desafía con malas contestaciones.",
+    "explanation": "Así no me hables. Podemos hablar, pero con respeto."
+  },
+  {
+    "id": 64,
+    "text": "Me siento mal por no tener paciencia con mis hijos.",
+    "explanation": "No he estado bien antes, voy a intentar hacerlo mejor ahora."
+  },
+  {
+    "id": 65,
+    "text": "Mis padres critican mi forma de educar a mis hijos.",
+    "explanation": "Agradezco vuestra opinión, pero esta decisión la tomo yo."
+  },
+  {
+    "id": 66,
+    "text": "Siento que mis padres no me ven como adulto.",
+    "explanation": "Necesito que confíes en que puedo tomar mis propias decisiones."
+  },
+  {
+    "id": 67,
+    "text": "Un hermano me habla con desprecio.",
+    "explanation": "No acepto que me hables así."
+  },
+  {
+    "id": 68,
+    "text": "Me comparo con mis hermanos.",
+    "explanation": "Cada uno tenemos caminos distintos y no necesito competir."
+  },
+  {
+    "id": 69,
+    "text": "Una persona invade mi tiempo sin preguntar.",
+    "explanation": "Ahora mismo no me viene bien, prefiero quedar en otro momento."
+  },
+  {
+    "id": 70,
+    "text": "Me cuesta cortar una conversación incómoda.",
+    "explanation": "Voy a dejarlo aquí, tengo que irme."
+  },
+
+  {
+    "id": 71,
+    "text": "Me siento culpable por pensar primero en mí.",
+    "explanation": "Cuidarme no significa dejar de querer a los demás."
+  },
+  {
+    "id": 72,
+    "text": "Me reprocho no haber hecho más en el pasado.",
+    "explanation": "Hice lo que pude con lo que sabía entonces."
+  },
+  {
+    "id": 73,
+    "text": "Me digo que no tengo derecho a quejarme.",
+    "explanation": "Mi malestar también es válido, aunque otros estén peor."
+  },
+  {
+    "id": 74,
+    "text": "Mi pareja quiere hablar cuando yo estoy muy alterado.",
+    "explanation": "Ahora mismo estoy demasiado nervioso, luego hablamos con calma."
+  },
+  {
+    "id": 75,
+    "text": "Mi pareja insiste en discutir en público.",
+    "explanation": "Prefiero que esto lo hablemos en privado."
+  },
+  {
+    "id": 76,
+    "text": "En el trabajo me siento infravalorado.",
+    "explanation": "Me gustaría saber cómo se valora mi trabajo y qué se espera de mí."
+  },
+  {
+    "id": 77,
+    "text": "Un compañero se apropia de mis ideas.",
+    "explanation": "Esa idea la propuse yo antes y me gustaría que se reconociera."
+  },
+  {
+    "id": 78,
+    "text": "Me siento agotado por estar siempre disponible.",
+    "explanation": "A partir de ahora voy a reservar más tiempo para mí."
+  },
+  {
+    "id": 79,
+    "text": "Me cuesta decir que no a la familia.",
+    "explanation": "Esta vez no puedo hacerlo, necesito descansar."
+  },
+  {
+    "id": 80,
+    "text": "Me enfado y luego me arrepiento.",
+    "explanation": "Antes he reaccionado mal, perdón, vamos a hablarlo mejor."
+  },
+
+  {
+    "id": 81,
+    "text": "Mi hijo no quiere cumplir una norma.",
+    "explanation": "Esta norma no es negociable, luego podemos hablar de cómo te sientes."
+  },
+  {
+    "id": 82,
+    "text": "Me siento desbordado por responsabilidades familiares.",
+    "explanation": "Necesito repartir mejor las tareas porque así no puedo seguir."
+  },
+  {
+    "id": 83,
+    "text": "Mis padres me recuerdan errores del pasado.",
+    "explanation": "Eso ya pasó, prefiero que no lo volvamos a sacar."
+  },
+  {
+    "id": 84,
+    "text": "Un amigo me decepciona.",
+    "explanation": "Esto que ha pasado me ha dolido y necesitaba decírtelo."
+  },
+  {
+    "id": 85,
+    "text": "Me cuesta aceptar que una relación ha cambiado.",
+    "explanation": "Las cosas ya no son como antes y tengo que aceptarlo."
+  },
+  {
+    "id": 86,
+    "text": "Me exijo estar siempre fuerte.",
+    "explanation": "Puedo permitirme estar cansado o triste."
+  },
+  {
+    "id": 87,
+    "text": "Me cuesta pedir perdón.",
+    "explanation": "Me he equivocado y lo siento."
+  },
+  {
+    "id": 88,
+    "text": "Me siento poco escuchado en familia.",
+    "explanation": "Necesito que me escuchéis sin juzgarme."
+  },
+  {
+    "id": 89,
+    "text": "Un desconocido me habla de forma agresiva.",
+    "explanation": "No voy a seguir esta conversación en este tono."
+  },
+  {
+    "id": 90,
+    "text": "Me siento agotado de dar explicaciones.",
+    "explanation": "No necesito justificar esto."
+  },
+
+  {
+    "id": 91,
+    "text": "Mi pareja espera que adivine lo que siente.",
+    "explanation": "Me ayudaría que me dijeras directamente lo que necesitas."
+  },
+  {
+    "id": 92,
+    "text": "Me cuesta disfrutar sin sentir culpa.",
+    "explanation": "Puedo disfrutar sin tener que ganármelo."
+  },
+  {
+    "id": 93,
+    "text": "Me siento inseguro al tomar decisiones.",
+    "explanation": "Voy a confiar en mi criterio y asumir lo que venga."
+  },
+  {
+    "id": 94,
+    "text": "Un compañero me critica delante de otros.",
+    "explanation": "Prefiero que si tienes algo que decirme, lo hagas en privado."
+  },
+  {
+    "id": 95,
+    "text": "Me cuesta expresar cariño verbalmente.",
+    "explanation": "No siempre me salen las palabras, pero sí el sentimiento."
+  },
+  {
+    "id": 96,
+    "text": "Me siento desbordado emocionalmente.",
+    "explanation": "Ahora mismo necesito parar y cuidarme."
+  },
+  {
+    "id": 97,
+    "text": "Me reprocho no ser como antes.",
+    "explanation": "He cambiado, y eso no es algo malo."
+  },
+  {
+    "id": 98,
+    "text": "Me cuesta aceptar límites de otros.",
+    "explanation": "Aunque no me guste, tengo que respetarlo."
+  },
+  {
+    "id": 99,
+    "text": "Me siento solo aunque esté acompañado.",
+    "explanation": "Necesito conectar de verdad, no solo estar."
+  },
+  {
+    "id": 100,
+    "text": "Me cuesta parar.",
+    "explanation": "Ahora voy a parar, aunque no todo esté hecho."
+  }
+]
